@@ -13,3 +13,5 @@ Hold a key, speak, release: local AI turns your speech into polished text at the
 [speech2anywhere.de](https://speech2anywhere.de) · [github.com/MikeGT4/speech2anywhere](https://github.com/MikeGT4/speech2anywhere)
 
 More at [digitalroots.de](https://www.digitalroots.de).
+
+You can reach us at [kontakt@digitalroots.de](mailto:kontakt@digitalroots.de).
