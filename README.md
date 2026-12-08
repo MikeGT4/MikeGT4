@@ -12,6 +12,12 @@ Hold a key, speak, release: local AI turns your speech into polished text at the
 
 [speech2anywhere.de](https://speech2anywhere.de) · [github.com/MikeGT4/speech2anywhere](https://github.com/MikeGT4/speech2anywhere)
 
+## Zini
+
+A Siamese cat who lives on your Windows taskbar or your Mac Dock. He walks, naps and hisses, and you can drop him onto your windows. It is free and open source under the MIT license.
+
+[github.com/MikeGT4/Zini](https://github.com/MikeGT4/Zini)
+
 More at [digitalroots.de](https://www.digitalroots.de).
 
 You can reach us at [kontakt@digitalroots.de](mailto:kontakt@digitalroots.de).
